@@ -1,0 +1,26 @@
+{
+ "uslub": "blok",
+ "nomi": "Bitta dars yuzta hayotni qutqardi",
+ "manba": "https://en.wikipedia.org/wiki/Tilly_Smith",
+ "sarlavha": {"matn": ["REAL VOQEA:", "*BITTA DARS*"], "davomi": 2.6},
+ "musiqa": "iliq",
+ "qahramonlar": {
+  "tilli": {"asos": "qiz", "sochRang": "#e2b25a", "kofta": "#ff8a3a", "shim": "#3a8fc0"},
+  "ona2": {"asos": "ona", "chopon": null, "jiyak": null, "sochRang": "#c98a4a", "kofta": "#f0f0f4", "shim": "#4a7ac0"},
+  "ota2": {"asos": "ota", "sochRang": "#a8703a", "kofta": "#3f9a8a", "shim": "#d8c08a", "moylov": null},
+  "ustoz": {"asos": "ota", "kofta": "#4a5a8a", "kozoynak": true, "moylov": null}
+ },
+ "kadrlar": [
+  {"matn": "O'n yoshli qiz *yuzga yaqin odamni* qutqarib qoldi.", "ohang": "mysterious", "joy": "dengiz", "aktyorlar": [{"kim": "tilli", "kayfiyat": "jiddiy"}], "kamera": {"tur": "yuz"}, "tovush": ["shuv"]},
+  {"matn": "2004-yil dekabr, Tailand. *Tilli Smit* oilasi bilan dam olayotgan edi.", "aytish": "Ikki ming to'rtinchi yil, dekabr. Tilli Smit oilasi bilan Tailandda dam olayotgan edi.", "joy": "dengiz", "aktyorlar": [{"kim": "ona2", "kayfiyat": "quvnoq", "x": -1.15}, {"kim": "tilli", "kayfiyat": "xursand", "harakat": "sakrash", "x": 0, "z": 0.3}, {"kim": "ota2", "kayfiyat": "quvnoq", "x": 1.15}], "kamera": {"tur": "keng"}, "musiqa": "quvnoq"},
+  {"matn": "Birdan dengiz suvi *g'alati ko'piklana* boshladi.", "ohang": "nervous", "joy": "dengiz", "aktyorlar": [{"kim": "tilli", "qarash": "orqa", "x": -0.6}], "kamera": {"tur": "keng", "nishon": "markaz", "burchak": 8, "harakat": "yaqinlash"}, "musiqa": "sirli", "tovush": ["shamol"]},
+  {"matn": "Hamma tomosha qilardi. Tilli esa *qotib qoldi*.", "joy": "dengiz", "aktyorlar": [{"kim": "tilli", "kayfiyat": "hayron", "keyin": {"t": 1.6, "kayfiyat": "qorqqan"}}], "kamera": {"tur": "yuz", "burchak": -18}, "effekt": ["savol"], "tovush": ["pop"]},
+  {"matn": "U buni *ikki hafta oldin* geografiya darsida ko'rgan edi.", "joy": "maktab", "joy_sozlama": {"yozuv": "SUNAMI"}, "rang": "iliq", "aktyorlar": [{"kim": "ustoz", "harakat": "korsatish", "x": -0.6, "gapiradi": true}, {"kim": "tilli", "harakat": "oylash", "kayfiyat": "tinch", "x": 0.75, "z": 0.3}], "kamera": {"tur": "orta"}, "tovush": ["ding"]},
+  {"matn": "Bu *sunami*! Hozir ulkan to'lqin keladi!", "ohang": "shouting", "joy": "dengiz", "aktyorlar": [{"kim": "tilli", "harakat": "qorqish", "kayfiyat": "qorqqan", "gapiradi": true}], "kamera": {"tur": "yuz", "harakat": "titra"}, "effekt": ["undov"], "musiqa": "xavotir", "tovush": ["gup"]},
+  {"matn": "Otasi qiziga *ishondi* va qo'riqchini ogohlantirdi.", "joy": "dengiz", "aktyorlar": [{"kim": "tilli", "qarash": 40, "kayfiyat": "qorqqan", "harakat": "korsatish", "gapiradi": true}, {"kim": "ota2", "qarash": -40, "kayfiyat": "jiddiy"}], "kamera": {"tur": "orta"}, "tovush": ["yurak"]},
+  {"matn": "Odamlar sohildan *yugurib* chiqib ketdi.", "joy": "dengiz", "aktyorlar": [{"kim": "ona2", "harakat": "yugurish", "kayfiyat": "qorqqan", "x": -1.15}, {"kim": "tilli", "harakat": "yugurish", "kayfiyat": "qorqqan", "x": 0, "z": 0.4}, {"kim": "ota2", "harakat": "yugurish", "kayfiyat": "jiddiy", "x": 1.15}], "kamera": {"tur": "keng"}, "effekt": ["tezlik"], "tovush": ["yugur"]},
+  {"matn": "Bir necha daqiqadan keyin *to'lqin keldi*.", "joy": "dengiz", "buyumlar": [{"nima": "tolqin", "z": -9, "yur": [0, 7]}], "kamera": {"tur": "keng", "harakat": "titra", "burchak": 0, "y": 0.6}, "tovush": ["gup", "shamol"]},
+  {"matn": "O'sha sohilda *hamma omon qoldi*.", "ohang": "relieved", "joy": "qishloq", "vaqt": "shom", "aktyorlar": [{"kim": "ona2", "harakat": "quvonish", "kayfiyat": "kulgi", "x": -1.15}, {"kim": "tilli", "kayfiyat": "xursand", "harakat": "quvonish", "x": 0, "z": 0.3}, {"kim": "ota2", "harakat": "quvonish", "kayfiyat": "xursand", "x": 1.15}], "kamera": {"tur": "keng"}, "effekt": ["yurak"], "musiqa": "iliq", "tovush": ["sehr"]},
+  {"matn": "Bitta dars. *Yuzta hayot*.", "ohang": "warm", "joy": "dengiz", "vaqt": "shom", "aktyorlar": [{"kim": "tilli", "kayfiyat": "tinch"}], "kamera": {"tur": "yaqin"}, "effekt": ["porla", "yulduz", "oq"], "rang": "iliq", "pauza": 1.1}
+ ]
+}

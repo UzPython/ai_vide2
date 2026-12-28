@@ -1,0 +1,13 @@
+import * as T from 'three';
+import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+export {T};
+export const V=(x,y,z)=>new T.Vector3(x,y,z),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=x=>{x=cl(x);return x*x*(3-2*x)},mix=(a,b,k)=>a+(b-a)*k;
+export const rnd=s=>{let a=s>>>0;return()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296}};
+export const M=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.55,metalness:0,...o});
+export const RB=(w,h,d,r=.05)=>new RoundedBoxGeometry(w,h,d,4,Math.min(r,w/2.01,h/2.01,d/2.01));
+export const mesh=(g,m,p=[0,0,0],par,s=true)=>{const o=new T.Mesh(g,m);o.position.set(...p);o.castShadow=s;o.receiveShadow=true;par&&par.add(o);return o};
+export const grp=(p,par)=>{const g=new T.Group();g.position.set(...p);par&&par.add(g);return g};
+export const tex=(w,h,fn,rep)=>{const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);const x=new T.CanvasTexture(c);x.colorSpace=T.SRGBColorSpace;x.anisotropy=8;if(rep){x.wrapS=x.wrapT=T.RepeatWrapping;x.repeat.set(...rep)}return x};
+export const decal=(map,w,h,p,par)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshStandardMaterial({map,transparent:true,depthWrite:false,roughness:.6,polygonOffset:true,polygonOffsetFactor:-2}));m.position.set(...p);par.add(m);return m};
+export const cyl=(a,b,h,n=24)=>new T.CylinderGeometry(a,b,h,n),sph=(r,n=20)=>new T.SphereGeometry(r,n,Math.round(n*.7)),cap=(r,l)=>new T.CapsuleGeometry(r,l,6,14);
+let GT;export const glow=(c,s,p,par,o=.8)=>{GT=GT||tex(128,128,g=>{const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.25,'rgba(255,255,255,.45)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,128,128)});const q=new T.Sprite(new T.SpriteMaterial({map:GT,color:c,transparent:true,opacity:o,blending:T.AdditiveBlending,depthWrite:false}));q.scale.set(s,s,1);q.position.set(...p);par.add(q);return q};
